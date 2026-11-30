@@ -1,3 +1,10 @@
+> **Fork de trabajo OpenReality3D (Fase 1) — 2026-11-30.** Este repositorio es un fork de OOOSplat
+> v0.9.0 para la auditoría y el desarrollo de OpenReality3D. Empieza por
+> [README-OPENREALITY3D.md](README-OPENREALITY3D.md) para los entregables de la Fase 1.
+> Working fork for OpenReality3D Phase 1; start at [README-OPENREALITY3D.md](README-OPENREALITY3D.md).
+> Upstream project, code history and trademarks belong to [ooolabdev/ooosplat](https://github.com/ooolabdev/ooosplat).
+> Modification notice: this fork adds the banner above and the `docs/openreality3d/` audit documents.
+
 <p align="center">
   <img src="assets/readme-logo.svg" alt="OOOSplat Logo" width="180">
 </p>
