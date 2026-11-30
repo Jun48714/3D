@@ -18,7 +18,8 @@ src-tauri/gen/
 .cache/
 
 # Local documentation and analysis reports.
-/docs/
+/docs/*
+!/docs/openreality3d/
 
 # Native engines are restored from engines/manifest.json by npm run setup:engines.
 engines/ffmpeg/**

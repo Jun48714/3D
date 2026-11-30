@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "project": "OpenReality3D",
+  "generatedAt": "2026-11-30",
+  "status": "not_measured_no_target_hardware",
+  "statusReason": "Phase 1 baseline requires the Mac mini M4 (16 GB) target and the user's iPhone reference video. This session runs on Windows 11 x64 with Intel UHD 770 and no reference capture. Values must not be filled with numbers from another machine.",
+  "upstream": {
+    "repository": "https://github.com/ooolabdev/ooosplat",
+    "baseTag": "0.9.0",
+    "baseCommit": "a4aa6c73839439f8239caee8fc1cbf86a178a878",
+    "releasePublishedAt": "2026-11-30T07:38:22Z",
+    "license": "Apache-2.0"
+  },
+  "targetHardware": {
+    "status": "not_available_in_this_session",
+    "model": "Mac mini M4",
+    "soc": "Apple M4",
+    "memoryBytes": 17179869184,
+    "memoryNote": "16 GB unified memory",
+    "architecture": "arm64",
+    "gpu": "Apple GPU via Metal",
+    "minimumMacOS": "15.0",
+    "enginePins": {
+      "ffmpeg": "8.1.2 (Apple arm64 LGPL shared)",
+      "colmap": "4.2.1 (colmap-4.2.1-runtime.2, Ceres CPU CLI-only)",
+      "ooobrush": "1.1.0 (ooo-v1.1.0, aarch64-apple-darwin)",
+      "moge2": "MoGe-2 ViT-B Normal ONNX (bundled in 0.9.0; license of weights to verify)"
+    }
+  },
+  "measurementHost": {
+    "os": "Windows 11 Pro 10.0.26200 x64",
+    "cpuGpu": "Intel UHD Graphics 770 (no CUDA, no NVIDIA, no Metal)",
+    "memoryBytes": 16774926336,
+    "freeDiskGB": 620.3,
+    "node": "24.22.0",
+    "npm": "11.19.1",
+    "rust": "1.100.0 x86_64-pc-windows-msvc",
+    "validFor": [
+      "frontend build",
+      "unit tests",
+      "static analysis",
+      "non-macOS verification scripts"
+    ],
+    "notValidFor": [
+      "target performance",
+      "Metal/OOOBrush macOS",
+      "MCP + OpenCode on target",
+      "quality thresholds"
+    ]
+  },
+  "referenceInput": {
+    "status": "pending_user_capture",
+    "description": "User's own iPhone video of a room, 30-60 s, slow walk around the space, good light, start and end at the same point.",
+    "requiredMetadata": [
+      "codec",
+      "resolution",
+      "fps/VFR",
+      "HDR",
+      "rotation",
+      "duration",
+      "file size"
+    ],
+    "alternatives": {
+      "synthetic": "FFmpeg-generated clips for error cases only (valid, corrupt, static, duplicated frames, too short). Not a quality baseline.",
+      "publicDataset": "Small Mip-NeRF 360 scene only after license review; must not be committed to the repo."
+    }
+  },
+  "profiles": {
+    "fast": {
+      "mcpQuality": "fast",
+      "status": "not_measured",
+      "stages": {
+        "import": {
+          "wallTimeS": null,
+          "peakMemoryMB": null
+        },
+        "analysis": {
+          "wallTimeS": null,
+          "peakMemoryMB": null
+        },
+        "frameSelection": {
+          "wallTimeS": null,
+          "framesSelected": null
+        },
+        "sfm": {
+          "wallTimeS": null,
+          "peakMemoryMB": null,
+          "registeredCameras": null,
+          "totalCameras": null,
+          "registrationPct": null,
+          "meanReprojectionErrorPx": null,
+          "disconnectedModels": null,
+          "sparsePoints": null
+        },
+        "training": {
+          "wallTimeS": null,
+          "peakMemoryMB": null,
+          "iterations": null,
+          "gaussianBudget": null
+        },
+        "evaluation": {
+          "psnr": null,
+          "ssim": null,
+          "heldOutViews": null
+        },
+        "export": {
+          "wallTimeS": null,
+          "outputBytes": null,
+          "format": null
+        }
+      },
+      "output": {
+        "finalPlyBytes": null,
+        "projectBytes": null
+      }
+    },
+    "balanced": {
+      "mcpQuality": "balanced",
+      "status": "not_measured",
+      "stages": {
+        "import": {
+          "wallTimeS": null,
+          "peakMemoryMB": null
+        },
+        "analysis": {
+          "wallTimeS": null,
+          "peakMemoryMB": null
+        },
+        "frameSelection": {
+          "wallTimeS": null,
+          "framesSelected": null
+        },
+        "sfm": {
+          "wallTimeS": null,
+          "peakMemoryMB": null,
+          "registeredCameras": null,
+          "totalCameras": null,
+          "registrationPct": null,
+          "meanReprojectionErrorPx": null,
+          "disconnectedModels": null,
+          "sparsePoints": null
+        },
+        "training": {
+          "wallTimeS": null,
+          "peakMemoryMB": null,
+          "iterations": null,
+          "gaussianBudget": null
+        },
+        "evaluation": {
+          "psnr": null,
+          "ssim": null,
+          "heldOutViews": null
+        },
+        "export": {
+          "wallTimeS": null,
+          "outputBytes": null,
+          "format": null
+        }
+      },
+      "output": {
+        "finalPlyBytes": null,
+        "projectBytes": null
+      }
+    },
+    "high": {
+      "mcpQuality": "high",
+      "status": "not_measured",
+      "stages": {
+        "import": {
+          "wallTimeS": null,
+          "peakMemoryMB": null
+        },
+        "analysis": {
+          "wallTimeS": null,
+          "peakMemoryMB": null
+        },
+        "frameSelection": {
+          "wallTimeS": null,
+          "framesSelected": null
+        },
+        "sfm": {
+          "wallTimeS": null,
+          "peakMemoryMB": null,
+          "registeredCameras": null,
+          "totalCameras": null,
+          "registrationPct": null,
+          "meanReprojectionErrorPx": null,
+          "disconnectedModels": null,
+          "sparsePoints": null
+        },
+        "training": {
+          "wallTimeS": null,
+          "peakMemoryMB": null,
+          "iterations": null,
+          "gaussianBudget": null
+        },
+        "evaluation": {
+          "psnr": null,
+          "ssim": null,
+          "heldOutViews": null
+        },
+        "export": {
+          "wallTimeS": null,
+          "outputBytes": null,
+          "format": null
+        }
+      },
+      "output": {
+        "finalPlyBytes": null,
+        "projectBytes": null
+      }
+    }
+  },
+  "qualityThresholds": {
+    "status": "not_set_until_baseline",
+    "note": "Minimum registration %, reprojection error ceiling and PSNR floor must be derived from the measured baseline, not chosen a priori."
+  },
+  "proxyMeasurements": [
+    {
+      "command": "npm ci --no-audit --no-fund",
+      "host": "windows-x64",
+      "result": "ok",
+      "wallTimeS": 16,
+      "packages": 173,
+      "label": "[hardware-host]"
+    },
+    {
+      "command": "npm run build",
+      "host": "windows-x64",
+      "result": "ok",
+      "label": "[hardware-host]",
+      "notes": "html-viewer + tsc -b + vite build; chunk-size and node:* externalization warnings only"
+    },
+    {
+      "command": "npm test",
+      "host": "windows-x64",
+      "result": "ok",
+      "testFiles": 90,
+      "tests": 1007,
+      "diagnosticsTests": 8,
+      "wallTimeS": 36.06,
+      "label": "[hardware-host]"
+    },
+    {
+      "command": "npm run verify:licenses",
+      "host": "windows-x64",
+      "result": "ok",
+      "label": "[hardware-host]"
+    },
+    {
+      "command": "npm run verify:docs",
+      "host": "windows-x64",
+      "result": "ok",
+      "markdownFiles": 35,
+      "label": "[hardware-host]"
+    },
+    {
+      "command": "npm run test:engine-scripts",
+      "host": "windows-x64",
+      "result": "fail",
+      "failureCause": "macOS notice tests invoke /bin/bash, absent on Windows",
+      "codeFault": false,
+      "label": "[sim]"
+    }
+  ],
+  "harness": {
+    "referenceVideoPath": "set by user on the Mac, outside the repository",
+    "projectRoot": "a fresh directory on the Mac, outside the repository",
+    "commands": [
+      "npm run build:engines:macos  # macOS engines are not hash-locked in 0.9.0; build + OOOSPLAT_ENGINE_BUILD_VERIFY=1 + OOOSPLAT_MACOS_ENGINE_ARCHIVE",
+      "npm run verify:engines:macos",
+      "npm run verify:licenses",
+      "npm run verify:colmap-lock",
+      "npm run test:inference-bundle",
+      "npm run build:local",
+      "open the .app (remove quarantine only for that app if needed), Settings -> MCP off, run the reference video at Fast, Balanced and High",
+      "record wall time per stage from logs, peak memory (memory_pressure / vm_stat), output size, registered cameras and reprojection error from the app UI/logs"
+    ],
+    "resultCollection": "docs/openreality3d/MAC_HANDOFF.md",
+    "updateInstructions": "Replace the nulls above with measured values, set status to measured, keep the host and input hashes; never copy values from another machine."
+  }
+}
