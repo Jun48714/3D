@@ -15,6 +15,7 @@ Este repositorio contiene el fork de trabajo de **OpenReality3D** sobre
 
 | Documento | Contenido |
 |---|---|
+| [docs/openreality3d/MASTER_PLAN.md](docs/openreality3d/MASTER_PLAN.md) | **Plan maestro completo**: visión, arquitectura, qué hay, qué falta por fases y criterios de cierre |
 | [docs/openreality3d/AUDIT.md](docs/openreality3d/AUDIT.md) | Arquitectura real, reutilización, huecos, riesgos y licencias |
 | [docs/openreality3d/PROGRESS.md](docs/openreality3d/PROGRESS.md) | Entorno, verificado, pendiente y bloqueos |
 | [docs/openreality3d/DECISIONS.md](docs/openreality3d/DECISIONS.md) | ADR-001…009 (base 0.9.0, MCP, Modo C, licencias, Git…) |
