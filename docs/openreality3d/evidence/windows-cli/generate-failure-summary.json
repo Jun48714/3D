@@ -1,0 +1,10 @@
+﻿{
+  "projectDir": "20261130-100732_synthetic_33bf0aef",
+  "status": "failed",
+  "quality": "fast",
+  "durationMs": 28845,
+  "createdAt": "2026-11-30T15:07:33.402516300Z",
+  "completedAt": "2026-11-30T15:08:03.178128100Z",
+  "failureMessageFirstLines": "COLMAP mapper attempt 4: exit_code: Some(1) (0x00000001)\nI20261130 10:08:02.203300 24288 incremental_pipeline.cc:472] => No good initial image pair found.\nI20261130 10:08:02.267437 24288 incremental_pipeline.cc:472] => No good initial image pair found.\nI20261130 10:08:02.332766 24288 incremental_pipeline.cc:472] => No good initial image pair found.\nI20261130 10:08:02.398747 24288 incremental_pipeline.cc:472] => No good initial image pair found.\n--- current attempt tail ---",
+  "output": null
+}

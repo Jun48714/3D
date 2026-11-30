@@ -1,0 +1,91 @@
+﻿{
+  "colmap": null,
+  "generationPolicy": {
+    "autoRetryEnabled": true,
+    "frameSamplingFps": 1.0,
+    "frameSamplingRatio": null,
+    "geometryAssistanceEnabled": true,
+    "version": 8
+  },
+  "gpu": {
+    "devices": [
+      {
+        "adapterIndex": 0,
+        "colmapCompatible": false,
+        "colmapGpuIndex": null,
+        "deviceKind": "integratedGpu",
+        "driver": "Intel Corporation",
+        "duplicateModel": false,
+        "localDeviceId": "gpu-5a1e51eb2226dd34",
+        "name": "Intel(R) UHD Graphics 770",
+        "recommended": true,
+        "selectionConfidence": "uniqueModel",
+        "totalMemoryMb": null,
+        "vendor": "Intel"
+      }
+    ],
+    "recommendedDeviceId": "gpu-5a1e51eb2226dd34",
+    "selection": {
+      "deviceKind": "integratedGpu",
+      "localDeviceId": "gpu-5a1e51eb2226dd34",
+      "selectionConfidence": "uniqueModel"
+    }
+  },
+  "inputs": {
+    "items": [
+      {
+        "cameraRelation": null,
+        "confirmedImageOrder": false,
+        "confirmedSmallImages": false,
+        "frameRemovalFps": null,
+        "id": "64103003-6aaa-4332-8ce6-4cfd5988c8c0",
+        "identity": "870dd3126632c8bea52c1f87c4b8a665e5a5698c2116a99db8bfcdf7b6c70a35",
+        "imageMatchingStrategy": "exhaustive",
+        "projection": "perspective",
+        "source": {
+          "kind": "video",
+          "path": "\\\\?\\C:\\Users\\UNAS\\Downloads\\3D\\or3d-run\\media\\synthetic.mp4"
+        }
+      }
+    ],
+    "mode": "materials"
+  },
+  "materials": [
+    {
+      "dimensions": [],
+      "id": "64103003-6aaa-4332-8ce6-4cfd5988c8c0",
+      "identity": "870dd3126632c8bea52c1f87c4b8a665e5a5698c2116a99db8bfcdf7b6c70a35",
+      "imageSequence": null,
+      "legacyIdentity": "68fe7f48997c49319ac27877bbaba820d6300313cc85e31c51bbc20b6828febe",
+      "plan": {
+        "bridgeSourceFrames": 240,
+        "estimatedFrames": 30,
+        "minimumFrameOverrideApplied": true,
+        "rescueMaxFrames": 36,
+        "retentionRatio": 0.125,
+        "samplingFps": 3.75
+      },
+      "projectionDetection": {
+        "confirmedErp": false,
+        "previewJpeg": [],
+        "reason": "Full panorama requires a 2:1 MP4. Ordinary video remains available.",
+        "requiresChoice": false,
+        "sourceIdentity": "870dd3126632c8bea52c1f87c4b8a665e5a5698c2116a99db8bfcdf7b6c70a35",
+        "supportedErp": false,
+        "unsupported": false
+      },
+      "video": {
+        "codec": "mpeg4",
+        "duration": 8.0,
+        "fps": 30.0,
+        "hasAlpha": false,
+        "height": 720,
+        "pixelFormat": "yuv420p",
+        "rotation": 0,
+        "totalFrames": 240,
+        "width": 1280
+      }
+    }
+  ],
+  "planIsEstimate": true
+}

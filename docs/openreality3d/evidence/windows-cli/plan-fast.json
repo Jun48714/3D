@@ -1,0 +1,8 @@
+﻿{
+  "retentionRatio": 0.125,
+  "samplingFps": 3.75,
+  "estimatedFrames": 30,
+  "rescueMaxFrames": 36,
+  "bridgeSourceFrames": 240,
+  "minimumFrameOverrideApplied": true
+}

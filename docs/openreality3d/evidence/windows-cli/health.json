@@ -1,0 +1,59 @@
+﻿[
+  {
+    "kind": "ffmpeg",
+    "path": "C:\\Users\\UNAS\\Downloads\\3D\\ooosplat-release\\engines\\ffmpeg\\ffmpeg.exe",
+    "exists": true,
+    "canStart": true,
+    "version": "ffmpeg version n8.1.3-9-g29e619e767-20260930 Copyright (c) 2000-2026 the FFmpeg developers",
+    "cpuOnly": null,
+    "acceleration": null,
+    "detail": "引擎可启动"
+  },
+  {
+    "kind": "ffprobe",
+    "path": "C:\\Users\\UNAS\\Downloads\\3D\\ooosplat-release\\engines\\ffmpeg\\ffprobe.exe",
+    "exists": true,
+    "canStart": true,
+    "version": "ffprobe version n8.1.3-9-g29e619e767-20260930 Copyright (c) 2007-2026 the FFmpeg developers",
+    "cpuOnly": null,
+    "acceleration": null,
+    "detail": "引擎可启动"
+  },
+  {
+    "kind": "colmap",
+    "path": "C:\\Users\\UNAS\\Downloads\\3D\\ooosplat-release\\engines\\colmap\\bin\\colmap.exe",
+    "exists": true,
+    "canStart": true,
+    "version": "I20261130 14:17:57.227174 11636 option_manager.cc:1319] COLMAP 4.2.1 (Commit bd1fcf6 on 2026-09-29 with CUDA, std hash maps)",
+    "cpuOnly": false,
+    "acceleration": {
+      "backend": "cpu",
+      "detectionState": "unavailable",
+      "reasonCode": "nvidiaSmiNotFound",
+      "reason": "未检测到 NVIDIA 驱动，已使用 CPU",
+      "device": null,
+      "requirements": {
+        "minimumDriverVersion": "580.00",
+        "minimumComputeCapability": "7.5"
+      },
+      "detectedNvidiaDeviceCount": 0
+    },
+    "colmapCliFamily": "modern4",
+    "detail": "COLMAP 4.x CLI；未检测到 NVIDIA 驱动，已使用 CPU；BA: Ceres CPU; no compatible Caspar GPU (or macOS CPU build)"
+  },
+  {
+    "kind": "brush",
+    "path": "C:\\Users\\UNAS\\Downloads\\3D\\ooosplat-release\\engines\\brush\\brush_app.exe",
+    "exists": true,
+    "canStart": true,
+    "version": "brush-cli 1.0.0",
+    "cpuOnly": null,
+    "acceleration": null,
+    "geometryModel": {
+      "state": "ready",
+      "path": "\\\\?\\C:\\Users\\UNAS\\Downloads\\3D\\ooosplat-release\\engines\\inference\\bundle\\models\\moge2-vitb-normal\\model.onnx",
+      "detail": "模型资源校验通过；实际推理将在任务中验证"
+    },
+    "detail": "OOOBrush ooo-v1.1.0 无界面 CLI 可启动；GPU 训练将在任务中验证"
+  }
+]

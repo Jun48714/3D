@@ -1,0 +1,11 @@
+﻿{
+  "duration": 8.0,
+  "width": 1280,
+  "height": 720,
+  "fps": 30.0,
+  "totalFrames": 240,
+  "codec": "mpeg4",
+  "rotation": 0,
+  "pixelFormat": "yuv420p",
+  "hasAlpha": false
+}
